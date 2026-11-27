@@ -22,11 +22,13 @@
 
 ## 💖 About Me
 
-🎓 B.Tech CSE Student @ **VIT Bhopal** (2023–2027)
+🎓 Final-year B.Tech CSE student @ **VIT Bhopal** (2023–2027)
 
-💻 **Full Stack Developer** with a strong interest in Software Testing, QA Automation, and Open Source.
+💻 **Full Stack Developer** with hands-on experience in Software Testing, QA Automation, and Open Source.
 
-🌱 Currently learning **Selenium WebDriver, TestNG, React, and Android Development**.
+💼 Completed a **Software Testing (QA) internship at TEOCO**, automating test scenarios with Java and Selenium WebDriver.
+
+🌱 Currently learning **React and Android Development**, and building more full-stack projects.
 
 🚀 Passionate about building reliable software through testing, automation, and continuous learning.
 
@@ -36,19 +38,19 @@
 
 ### Languages
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### Testing & QA
 
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![TestNG](https://img.shields.io/badge/TestNG-E33332?style=flat-square) ![Manual Testing](https://img.shields.io/badge/Manual_Testing-0A66C2?style=flat-square) ![Test Case Design](https://img.shields.io/badge/Test_Case_Design-FF6F00?style=flat-square)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white) ![TestNG](https://img.shields.io/badge/TestNG-E33332?style=flat-square) ![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=flat-square&logo=cucumber&logoColor=white) ![JUnit](https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white) ![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square) ![Manual Testing](https://img.shields.io/badge/Manual_Testing-0A66C2?style=flat-square) ![Test Case Design](https://img.shields.io/badge/Test_Case_Design-FF6F00?style=flat-square)
 
-### Frontend & App Development
+### Frontend, Backend & App Development
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ### Databases
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Cloud & DevOps
 
@@ -91,8 +93,9 @@
 
 - 🥈 Smart India Hackathon Internal Finalist
 - 🌟 GSSoC Open Source Contributor
-- 💼 Software Testing Intern @ TEOCO
-- 🧪 Selenium + TestNG Automation
+- 💼 Completed Software Testing Internship @ TEOCO
+- 🧪 Selenium + TestNG + Cucumber Automation
+- 🛠️ Built TestForge, a full-stack test automation project
 - ☁️ AWS, Docker, Full-Stack Development
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=E91E8C&height=2&section=header" width="100%" alt=""/>
@@ -101,7 +104,7 @@
 
 | Project | Description | Tech Stack |
 | ------- | ----------- | ---------- |
-| **[TestForge](https://github.com/manishamitra30/testforge)** 🚧 *In Progress* | Full-stack test automation project currently under development, with a separate backend and frontend and a PostgreSQL database running through Docker Compose. | Java, PostgreSQL, Docker |
+| **[TestForge](https://github.com/manishamitra30/testforge)** | Full-stack test automation project with a separate backend and frontend and a PostgreSQL database running through Docker Compose. | Java, PostgreSQL, Docker |
 | **[Business OS](https://github.com/manishamitra30/business_os)** | Business analytics dashboard that analyzes sales, customer, inventory and expense data, with a Python backend and a Next.js frontend. | Python, Next.js, TypeScript |
 | **[Autonomous Choke Controller](https://github.com/manishamitra30/autonomous-choke-controller)** | AI-driven Model Predictive Control (MPC) system with a digital twin to optimize choke valve performance in oil & gas systems. Focuses on real-time decision-making, disturbance handling, and production optimization. | Python, Control Systems, AI/ML, Simulation |
 | **[Persona Cloak](https://github.com/manishamitra30/personality-cloaking-project)** | Privacy-focused AI solution to conceal digital personality traits using intelligent data transformation techniques with an interactive dashboard. | Python, Streamlit, Machine Learning |
@@ -116,16 +119,16 @@
 <sub>Click a project to expand 👇</sub>
 
 <details>
-<summary><b>🚧 TestForge</b> — <i>In Progress</i></summary>
+<summary><b>🧪 TestForge</b></summary>
 <br/>
 
-A full-stack test automation project that I am actively building.
+A full-stack test automation project, built end to end.
 
-**What's in it so far**
+**What's in it**
 
 - Separate backend and frontend modules in one repository
 - PostgreSQL 15 database containerized with Docker Compose
-- Java-based codebase under active development
+- Java-based codebase
 
 </details>
 
