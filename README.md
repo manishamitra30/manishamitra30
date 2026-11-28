@@ -252,8 +252,16 @@ Solutions and projects from the Cognizant Deep Skilling Java Full Stack program.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishamitra30&show_icons=true&hide_border=false&bg_color=1A0B14&border_color=E91E8C&title_color=FF4DBA&icon_color=E91E8C&text_color=FFFFFF" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishamitra30&layout=compact&bg_color=1A0B14&border_color=E91E8C&title_color=FF4DBA&text_color=FFFFFF" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=manishamitra30&show_icons=true&include_all_commits=true&hide_border=false&bg_color=1A0B14&border_color=E91E8C&title_color=FF4DBA&icon_color=E91E8C&text_color=FFFFFF" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manishamitra30&layout=compact&langs_count=8&bg_color=1A0B14&border_color=E91E8C&title_color=FF4DBA&text_color=FFFFFF" alt="Top languages"/>
+
+<br/>
+
+<img height="170" src="https://streak-stats.demolab.com?user=manishamitra30&background=1A0B14&border=E91E8C&ring=E91E8C&fire=FF4DBA&currStreakLabel=FF4DBA&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=AAAAAA" alt="GitHub streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=manishamitra30&bg_color=1A0B14&color=FF4DBA&line=E91E8C&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
 
 </div>
 
